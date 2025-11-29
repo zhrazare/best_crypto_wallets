@@ -1,0 +1,19 @@
+body {
+    direction: rtl;
+    font-family: sans-serif;
+    line-height: 1.9;
+    padding: 25px;
+    max-width: 900px;
+    margin: auto;
+}
+h1, h2, h3 {
+    color: #222;
+}
+ul {
+    background: #f8f8f8;
+    padding: 15px;
+    border-radius: 10px;
+}
+li {
+    margin-bottom: 8px;
+}
